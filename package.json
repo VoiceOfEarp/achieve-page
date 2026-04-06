@@ -1,0 +1,25 @@
+{
+  "name": "voice-earp-pages",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.23.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "import:parkyuha": "tsx scripts/import-parkyuha-lawsuits.ts",
+    "import:book": "tsx scripts/import-voiceofearp-book.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.12.2",
+    "he": "^1.2.0",
+    "node-html-markdown": "^2.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitepress": "2.0.0-alpha.17"
+  }
+}
